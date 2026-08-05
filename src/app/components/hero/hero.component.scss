@@ -1,0 +1,245 @@
+.hero-section{
+
+    min-height:100vh;
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    align-items:center;
+
+    background:#070B1A;
+
+}
+
+.hero-tag{
+
+    color:#00C6FF;
+
+    font-weight:600;
+
+    letter-spacing:1px;
+
+}
+
+.hero-role{
+
+    color:#C8D2E0;
+
+    font-weight:300;
+
+}
+
+.hero-description{
+
+    color:#A8B3C7;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    max-width:620px;
+
+}
+
+.hero-image{
+
+    position:relative;
+
+    width:380px;
+
+    height:380px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    padding:8px;
+
+    background:linear-gradient(135deg,#00C6FF,#7F5AF0);
+
+    animation:rotate 12s linear infinite;
+
+}
+
+.hero-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:8px solid #070B1A;
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.social-icons a{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#111827;
+
+    color:white;
+
+    font-size:22px;
+
+    transition:.3s;
+
+    text-decoration:none;
+
+}
+
+.social-icons a:hover{
+
+    background:#00C6FF;
+
+    color:#070B1A;
+
+    transform:translateY(-8px);
+
+}
+
+.bg-shape{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+}
+
+.shape1{
+
+    width:350px;
+
+    height:350px;
+
+    background:#00C6FF;
+
+    left:-120px;
+
+    top:-100px;
+
+}
+
+.shape2{
+
+    width:280px;
+
+    height:280px;
+
+    background:#7F5AF0;
+
+    right:-120px;
+
+    bottom:-50px;
+
+}
+
+.scroll-down{
+
+    position:absolute;
+
+    bottom:25px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:white;
+
+    font-size:30px;
+
+    animation:bounce 2s infinite;
+
+}
+
+@keyframes bounce{
+
+0%,100%{
+
+transform:translate(-50%,0);
+
+}
+
+50%{
+
+transform:translate(-50%,12px);
+
+}
+
+}
+
+@keyframes rotate{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+@media(max-width:992px){
+
+.hero-section{
+
+text-align:center;
+
+padding-top:120px;
+
+}
+
+.hero-description{
+
+margin:auto;
+
+}
+
+.hero-image{
+
+width:280px;
+
+height:280px;
+
+margin-top:50px;
+
+}
+
+.social-icons{
+
+justify-content:center;
+
+}
+
+}

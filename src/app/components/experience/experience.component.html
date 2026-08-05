@@ -1,0 +1,111 @@
+<section class="experience-section py-5" id="experience">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <span class="section-subtitle">
+
+                EXPERIENCE
+
+            </span>
+
+            <h2 class="section-title mt-3">
+
+                Professional Experience
+
+            </h2>
+
+            <p class="section-description">
+
+                My journey building enterprise Banking & FinTech applications.
+
+            </p>
+
+        </div>
+
+        <div
+            class="experience-card"
+            *ngFor="let exp of experiences">
+
+            <div class="row align-items-start">
+
+                <div class="col-lg-3">
+
+                    <div class="company-box">
+
+                        <div class="company-logo">
+
+                            <i class="fas fa-briefcase"></i>
+
+                        </div>
+
+                        <h4>
+
+                            {{exp.designation}}
+
+                        </h4>
+
+                        <h5>
+
+                            {{exp.company}}
+
+                        </h5>
+
+                        <p>
+
+                            {{exp.duration}}
+
+                        </p>
+
+                        <span>
+
+                            {{exp.location}}
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-9">
+
+                    <div class="experience-content">
+
+                        <p class="experience-description">
+
+                            {{exp.description}}
+
+                        </p>
+
+                        <ul>
+
+                            <li *ngFor="let item of exp.responsibilities">
+
+                                {{item}}
+
+                            </li>
+
+                        </ul>
+
+                        <div class="tech-stack">
+
+                            <span *ngFor="let tech of exp.technologies">
+
+                                {{tech}}
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

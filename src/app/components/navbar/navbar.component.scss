@@ -1,0 +1,121 @@
+.custom-navbar{
+
+    transition:.35s ease;
+
+    padding:18px 0;
+
+}
+
+.custom-navbar.scrolled{
+
+    background:rgba(7,11,26,.88);
+
+    backdrop-filter:blur(16px);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.25);
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#fff !important;
+
+}
+
+.logo span{
+
+    color:#00C6FF;
+
+}
+
+.nav-link{
+
+    color:#d8d8d8 !important;
+
+    margin:0 15px;
+
+    position:relative;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.nav-link:hover{
+
+    color:#00C6FF !important;
+
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:2px;
+
+    background:#00C6FF;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover::after{
+
+    width:100%;
+
+}
+
+.navbar-toggler{
+
+    border:none;
+
+    color:white;
+
+}
+
+.navbar-toggler:focus{
+
+    box-shadow:none;
+
+}
+
+.navbar-collapse{
+
+    transition:.3s;
+
+}
+
+@media(max-width:991px){
+
+.navbar-collapse{
+
+background:#0B1226;
+
+padding:20px;
+
+margin-top:15px;
+
+border-radius:15px;
+
+}
+
+.nav-link{
+
+margin:12px 0;
+
+}
+
+}

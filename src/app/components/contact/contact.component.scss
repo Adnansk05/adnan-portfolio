@@ -1,0 +1,247 @@
+.form-control::placeholder{
+    color:#cbd5e1;
+    opacity:1;
+}
+.contact-section{
+
+    background:#08101f;
+
+    padding:100px 0;
+
+}
+
+.container{
+
+    max-width:1350px;
+
+}
+
+.section-subtitle{
+
+    color:#00C6FF;
+
+    letter-spacing:3px;
+
+    font-weight:600;
+
+}
+
+.section-title{
+
+    font-size:56px;
+
+    font-weight:700;
+
+}
+
+.section-description{
+
+    color:#AAB7CF;
+
+    font-size:20px;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.contact-info,
+.contact-form{
+
+    background:#171B2A;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    height:100%;
+
+}
+
+.contact-info h3{
+
+    margin-bottom:20px;
+
+}
+
+.contact-info p{
+
+    color:#B8C4D7;
+
+    margin-bottom:35px;
+
+}
+
+.info-item{
+
+    display:flex;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.info-item i{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:#132A48;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#00C6FF;
+
+    font-size:20px;
+
+}
+
+.info-item h5{
+
+    margin-bottom:5px;
+
+}
+
+.info-item span{
+
+    color:#B8C4D7;
+
+}
+
+.social-links{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:35px;
+
+}
+
+.social-links a{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#132A48;
+
+    color:#00C6FF;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.social-links a:hover{
+
+    background:#00C6FF;
+
+    color:#08101f;
+
+}
+
+.form-control{
+
+    background:#0F1629;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:#fff;
+
+    padding:15px;
+
+}
+
+.form-control:focus{
+
+    background:#0F1629;
+
+    color:#fff;
+
+    border-color:#00C6FF;
+
+    box-shadow:none;
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+.btn-primary-custom{
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    background:linear-gradient(135deg,#1DC8FF,#007BFF);
+
+    border:none;
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+.btn-primary-custom:hover{
+
+    transform:translateY(-3px);
+
+}
+
+@media(max-width:992px){
+
+.section-title{
+
+font-size:42px;
+
+}
+
+.contact-info{
+
+margin-bottom:30px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.section-title{
+
+font-size:34px;
+
+}
+
+.contact-info,
+.contact-form{
+
+padding:25px;
+
+}
+
+}
